@@ -38,3 +38,17 @@ Aplikasi membutuhkan backend yang aktif. Jalankan dulu backend sesuai README rep
 | Renter | renter1@sewanada.com, renter2@sewanada.com |
 
 ## 3. Progress Mingguan (Weekly Progress)
+
+
+### Minggu 1 ([16/11/26] - [16/11/26])
+
+- **Inisialisasi Proyek**: Pembuatan ulang proyek Android SewaNada dengan Jetpack Compose.
+
+### Minggu 2 ([27/11/26] - [27/11/26])
+
+- **Konfigurasi Proyek**: Izin internet dan akses HTTP lokal pada manifest, dependensi (Navigation, DataStore, Retrofit, Gson, OkHttp, Coil), konfigurasi Gradle dan JDK, nama aplikasi, serta string pencarian dan kategori.
+- **Tema Aplikasi**: Skema warna kustom pada tema aplikasi.
+- **Lapisan Data**: Antarmuka ApiService untuk seluruh endpoint API, AppRepository, dan konfigurasi `BASE_URL`.
+- **Komponen UI & Autentikasi**: Komponen UI bersama dan fungsi utilitas, AuthViewModel, serta layar login dan registrasi.
+- **Navigasi & Entry Point**: Navigasi aplikasi dengan pengelolaan rute, serta inisialisasi ServiceLocator dan AppRoot pada MainActivity.
+- **Fitur Admin**: Layar admin dan ViewModel untuk manajemen kategori dan pengguna.
