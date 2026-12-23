@@ -52,3 +52,11 @@ Aplikasi membutuhkan backend yang aktif. Jalankan dulu backend sesuai README rep
 - **Komponen UI & Autentikasi**: Komponen UI bersama dan fungsi utilitas, AuthViewModel, serta layar login dan registrasi.
 - **Navigasi & Entry Point**: Navigasi aplikasi dengan pengelolaan rute, serta inisialisasi ServiceLocator dan AppRoot pada MainActivity.
 - **Fitur Admin**: Layar admin dan ViewModel untuk manajemen kategori dan pengguna.
+
+### Minggu 3 ([23/12/26] - [24/12/26])
+
+- **Model Data**: Model data JSON untuk seluruh endpoint API.
+- **Penyimpanan Sesi**: Penyimpanan access token, refresh token, dan data peran pengguna dengan DataStore.
+- **Auto-Refresh Token**: ServiceLocator dengan interceptor yang menyisipkan token pada setiap request, serta authenticator yang memperbarui token otomatis saat server membalas 401.
+- **Entry Point Aplikasi**: Kelas Application untuk inisialisasi ServiceLocator.
+- **Tema Aplikasi**: Tema gelap satu mode dengan latar hitam dan teks putih.
