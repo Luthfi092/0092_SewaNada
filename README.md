@@ -60,3 +60,13 @@ Aplikasi membutuhkan backend yang aktif. Jalankan dulu backend sesuai README rep
 - **Auto-Refresh Token**: ServiceLocator dengan interceptor yang menyisipkan token pada setiap request, serta authenticator yang memperbarui token otomatis saat server membalas 401.
 - **Entry Point Aplikasi**: Kelas Application untuk inisialisasi ServiceLocator.
 - **Tema Aplikasi**: Tema gelap satu mode dengan latar hitam dan teks putih.
+
+
+
+
+### Minggu 4 ([25/12/26] - [29/12/26])
+
+- **Fitur Penyewa**: ViewModel dan layar katalog dengan pencarian, filter kategori dan rentang tanggal, detail alat, form sewa dengan date picker dan estimasi biaya, riwayat sewa, pembatalan pesanan, serta tulis, ubah, dan hapus review.
+- **File Storage Lokal**: Penyimpanan dan pembacaan nota sewa dalam format TXT di penyimpanan internal perangkat.
+- **Fitur Owner**: Daftar alat saya, form tambah dan ubah alat dengan foto dari galeri (dikompres sebelum diunggah), serta pesanan masuk dengan aksi setujui, tolak, serahkan, terima kembali, dan penanda pembayaran lunas.
+- **Profil Pengguna**: Lihat dan ubah profil serta keluar dengan konfirmasi.
